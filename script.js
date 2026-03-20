@@ -14,33 +14,33 @@ let songItems = Array.from(document.getElementsByClassName("songItem"));
 let songs = [
   {
     songName: "Miffy cafe",
-    filePath: "1.mp3",
-    coverPath: "Miffy icon.jpg",
+    filePath: "assest/1.mp3",
+    coverPath: "assest/Miffy icon.jpg",
   },
-  { songName: "Magnetic", filePath: "3.mp3", coverPath: "Magnetic cover.jpg" },
+  { songName: "Magnetic", filePath: "assest/3.mp3", coverPath: "assest/Magnetic cover.jpg" },
   {
     songName: "whatdoyousee",
-    filePath: "whatdoyousee.mp3",
-    coverPath: "cover6.jpg",
+    filePath: "assest/whatdoyousee.mp3",
+    coverPath: "assest/cover6.jpg",
   },
-  { songName: "FAVELA", filePath: "FAVELA.mp3", coverPath: "cover4.jpg" },
+  { songName: "FAVELA", filePath: "assest/FAVELA.mp3", coverPath: "assest/cover4.jpg" },
   {
     songName: "Sweet Memories",
-    filePath: "5.mp3",
-    coverPath: "cover5.jpg",
+    filePath: "assest/5.mp3",
+    coverPath: "assestcover5.jpg",
   },
   {
     songName: "Don't blame me",
-    filePath: "Don't blame me.mp3",
-    coverPath: "cover3.jpg",
+    filePath: "assest/Don't blame me.mp3",
+    coverPath: "assest/cover3.jpg",
   },
-  { songName: "Overdose", filePath: "Overdose.mp3", coverPath: "covers/7.jpg" },
+  { songName: "Overdose", filePath: "assest/Overdose.mp3", coverPath: "assest/cover7.jpg" },
   {
     songName: "Tv",
-    filePath: "Tv.mp3",
+    filePath: "assest/Tv.mp3",
     coverPath: "cover8.jpg",
   },
-  { songName: "Lover Girl", filePath: "Lover Girl.mp3", coverPath: "cover9.jpg" },
+  { songName: "Lover Girl", filePath: "assest/Lover Girl.mp3", coverPath: "assest/cover9.jpg" },
 ];
 
 
