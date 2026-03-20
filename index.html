@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUSIC2D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand">
+                <img src="logo.jpg" alt="Softplay"> MUSIC2D
+            </li>
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="songItemcontainer">
+            <div class="songList">
+                <h1>MUSIC</h1>
+
+                <div class="songItem">
+                    <img src="Miffy icon.jpg" alt="Miffy cafe">
+                    <span class="title">Miffy Cafe</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">05:12</span>
+                        <!-- ✅ Fixed: <i> tag, correct class, correct id -->
+                        <i id="0" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="magnetic.cover.jpg" alt="Magnetic">
+                    <span class="title">Magnetic</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">02:03</span>
+                        <i id="1" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover6.jpg" alt="Keep You">
+                    <span class="title">whatdoyousee</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">01:12</span>
+                        <i id="2" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover4.jpg" alt="FAVELA">
+                    <span class="title">FAVELA</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">02:18</span>
+                        <i id="3" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover5.jpg" alt="Sweet Memories">
+                    <span class="title">Sweet Memories</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">05:12</span>
+                        <i id="4" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover3.jpg" alt="Life">
+                    <span class="title">Don't Blame Me</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">03:57</span>
+                        <i id="5" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover7.jpg" alt="Run">
+                    <span class="title">Overdose</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">03:14</span>
+                        <i id="6" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover8.jpg" alt="Last Light">
+                    <span class="title">Tv</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">04:45</span>
+                        <i id="7" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="cover9.jpg" alt="Lover Girl">
+                    <span class="title">Lover Girl</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">02:44</span>
+                        <i id="8" class="far fa-play-circle songItemPlay"></i>
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ✅ Song banner now shows current cover + name -->
+        <div class="songBanner">
+            <img id="bannerCover">
+            
+        </div>
+    </div>
+
+    <div class="bottom">
+        <div class="myProgressBar">
+            <input type="range" name="range" id="myProgressBar" min="0" value="0" max="100">
+        </div>
+
+        <div class="icons">
+            <div class="playicons">
+                <!-- ✅ Added ids so JS can control prev/next -->
+                <i id="prev" class="fas fa-3x fa-step-backward"></i>
+                <!-- ✅ Added id="masterPlay" so JS finds it -->
+                <i id="masterPlay" class="fas fa-3x fa-play-circle"></i>
+                <i id="next" class="fas fa-3x fa-step-forward"></i>
+            </div>
+            <div class="songInfo">
+                <!-- ✅ Dynamic image and song name updated by JS -->
+                <img id="songInfoCover" src="cover1.jpg" width="90px" alt="cover">
+                <span id="songInfoName"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Font Awesome loaded BEFORE script so icons render -->
+    <script src="https://kit.fontawesome.com/21dcc035b1.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

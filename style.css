@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Lobster&display=swap');
+
+/* ── Design Tokens ─────────────────────────────────────── */
+:root {
+  --clr-bg:          #F1E8C7;
+  --clr-green:       #5D7B3D;
+  --clr-green-light: #9CA764;
+  --clr-green-dark:  #3e5429;
+  --clr-gold:        rgb(246, 201, 77);
+  --clr-gold-muted:  rgba(246, 201, 77, 0.15);
+  --clr-card:        #dde6ff;
+  --clr-text-dark:   #1a2410;
+
+  --radius-sm:  8px;
+  --radius-md:  14px;
+  --radius-lg:  20px;
+
+  --shadow-sm:  0 2px 8px rgba(0,0,0,0.12);
+  --shadow-md:  0 6px 24px rgba(0,0,0,0.18);
+  --shadow-lg:  0 12px 40px rgba(0,0,0,0.22);
+
+  --transition: 0.25s ease;
+}
+
+/* ── Reset ─────────────────────────────────────────────── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── Base ──────────────────────────────────────────────── */
+body {
+  background: var(--clr-bg);
+  font-family: 'EB Garamond', serif;
+  color: var(--clr-text-dark);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Nav ───────────────────────────────────────────────── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--clr-green);
+  box-shadow: var(--shadow-md);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  height: 58px;
+  padding: 0 16px;
+  color: var(--clr-gold);
+  gap: 4px;
+}
+
+nav ul li {
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  font-family: 'Iosevka Charon', monospace;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition);
+}
+
+nav ul li:not(.brand):hover {
+  background: var(--clr-gold-muted);
+  color: #fff;
+}
+
+/* ── Brand ─────────────────────────────────────────────── */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Lobster', cursive;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+  margin-right: auto;     /* push nav links to the right */
+}
+
+.brand img {
+  height: 40px;
+  width: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* ── Main Container ────────────────────────────────────── */
+.container {
+  color: #fff;
+  background: var(--clr-green);
+  background-image: url('bg2.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 68vh;
+  font-family: 'Iosevka Charon', monospace;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 28px auto;
+  width: min(70%, 960px);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px;
+  box-shadow: var(--shadow-lg);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* ── Song Item ─────────────────────────────────────────── */
+.songItemcontainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.songItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  background: rgba(221, 230, 255, 0.92);
+  color: var(--clr-text-dark);
+  border-radius: var(--radius-md);
+  padding: 0 16px 0 0;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition:
+    background var(--transition),
+    transform var(--transition),
+    box-shadow var(--transition);
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.songItem:hover {
+  background: rgba(246, 201, 77, 0.9);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+}
+
+.songItem img {
+  width: 48px;
+  height: 100%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: var(--radius-md) 0 0 var(--radius-md);
+}
+
+.title {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.timestamp {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--clr-green-dark);
+  flex-shrink: 0;
+}
+
+.timestamp i,
+.far {
+  cursor: pointer;
+  transition: color var(--transition), transform var(--transition);
+}
+
+.timestamp i:hover,
+.far:hover {
+  color: var(--clr-green);
+  transform: scale(1.2);
+}
+
+.far {
+  margin-left: 8px;
+}
+
+/* ── Song Info (album art overlay) ────────────────────── */
+.songInfo {
+  position: absolute;
+  left: 10vw;
+}
+
+.songInfo img {
+  opacity: 0;
+  transition: opacity 0.8s ease-in;
+}
+
+/* ── Icons ─────────────────────────────────────────────── */
+.icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.icons i {
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: var(--clr-gold);
+  transition: color var(--transition), transform var(--transition);
+}
+
+.icons i:hover {
+  color: #fff;
+  transform: scale(1.18);
+}
+
+/* ── Play Controls ─────────────────────────────────────── */
+.playicons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.playicons i {
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: var(--clr-gold);
+  transition: color var(--transition), transform var(--transition);
+}
+
+.playicons i:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* ── Progress Bar ──────────────────────────────────────── */
+.progressbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 0;
+}
+
+#myProgressBar {
+  width: 78vw;
+  max-width: 860px;
+  cursor: pointer;
+  accent-color: var(--clr-gold);
+  height: 4px;
+  border-radius: 99px;
+}
+
+/* ── Bottom Player Bar ─────────────────────────────────── */
+.bottom {
+  position: sticky;
+  bottom: 0;
+  height: 86px;
+  background: var(--clr-green-dark);
+  border-top: 2px solid var(--clr-green-light);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 20px;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.25);
+  z-index: 50;
+}
+
+.songBanner{
+    display: flex;
+    height: 70px;
+}
